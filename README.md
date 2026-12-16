@@ -4,7 +4,7 @@
 
 Bu kitap, büyük dil modellerinin (LLM) girdi işlemeden (tokenizasyon) transformer sonrası mimarilere (Mamba/SSM) kadar uzanan mimari derinliğini; GPT, Llama, DeepSeek ve Gemini gibi modern model ailelerinin mimari farklarını, ve RAG/Agent gibi sistem entegrasyon katmanlarını ele alır.
 
-📄 Tam metin: [bitirme.docx](bitirme.docx)
+📄 Tam metin: [LLM Anatomisi - Mimari Derinlik.pdf](LLM%20Anatomisi%20-%20Mimari%20Derinlik.pdf)
 
 ## İçindekiler
 
