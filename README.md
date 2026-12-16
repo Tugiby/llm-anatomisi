@@ -1,5 +1,4 @@
-# Transformer Anatomisi: Büyük Dil Modellerinin Mimari Derinliği
-
+# LLM Anatomisi: Mimari Derinlik
 **Yazarlar:** Tuğrul Akagündüz, Sevde Güven
 **Atatürk Üniversitesi — Bilgisayar Mühendisliği, Bitirme Projesi**
 
